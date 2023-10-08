@@ -1,0 +1,1 @@
+Function for creating HTML strings.
