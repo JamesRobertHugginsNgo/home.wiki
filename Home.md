@@ -6,7 +6,7 @@ Welcome to the home wiki!
 <thead>
 <tr>
 <th>
-Link
+Repo
 </th>
 <th>
 Description
@@ -23,6 +23,17 @@ make-html-string
 </th>
 <td>
 Function for making strings representing HTML elements.
+</td>
+</tr>
+
+<tr>
+<th>
+<a href="https://github.com/JamesRobertHugginsNgo/make-html-string">
+test-group
+</a>
+</th>
+<td>
+Function for testing JavaScript code.
 </td>
 </tr>
 
