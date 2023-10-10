@@ -17,6 +17,26 @@ Description
 
 <tr>
 <th>
+<a href="https://github.com/JamesRobertHugginsNgo/get-id">
+get-id
+</a>
+</th>
+<td>
+Function for generating a sequential ID for a prefix.
+</td>
+</tr>
+
+<tr>
+<th>
+html-component
+</th>
+<td>
+...
+</td>
+</tr>
+
+<tr>
+<th>
 <a href="https://github.com/JamesRobertHugginsNgo/make-html-string">
 make-html-string
 </a>
