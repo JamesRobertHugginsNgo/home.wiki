@@ -6,7 +6,7 @@ Welcome to the home wiki!
 <thead>
 <tr>
 <th>
-Repo
+Repository
 </th>
 <th>
 Description
