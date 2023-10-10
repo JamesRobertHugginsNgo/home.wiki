@@ -17,6 +17,15 @@ Description
 
 <tr>
 <th>
+form-html-component
+</th>
+<td>
+...
+</td>
+</tr>
+
+<tr>
+<th>
 <a href="https://github.com/JamesRobertHugginsNgo/get-id">
 get-id
 </a>
@@ -28,7 +37,9 @@ Function for generating a sequential ID for a prefix.
 
 <tr>
 <th>
+<a href="https://github.com/JamesRobertHugginsNgo/html-component">
 html-component
+</a>
 </th>
 <td>
 ...
