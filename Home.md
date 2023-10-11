@@ -60,7 +60,7 @@ html-component
 </a>
 </th>
 <td>
-...
+A module for custom HTML and behaviour.
 </td>
 </tr>
 
@@ -72,6 +72,15 @@ make-html-string
 </th>
 <td>
 Function for making strings representing HTML elements.
+</td>
+</tr>
+
+<tr>
+<th>
+router
+</th>
+<td>
+...
 </td>
 </tr>
 
