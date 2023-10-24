@@ -86,7 +86,7 @@ router
 
 <tr>
 <th>
-<a href="https://github.com/JamesRobertHugginsNgo/make-html-string">
+<a href="https://github.com/JamesRobertHugginsNgo/test-group">
 test-group
 </a>
 </th>
