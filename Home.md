@@ -49,7 +49,7 @@ get-id
 </a>
 </th>
 <td>
-Function for generating a sequential ID for a prefix.
+Returns a unique ID for a given prefix.
 </td>
 </tr>
 
