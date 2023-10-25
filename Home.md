@@ -71,7 +71,7 @@ make-html-string
 </a>
 </th>
 <td>
-Function for making strings representing HTML elements.
+Returns a valid HTML tag as a string.
 </td>
 </tr>
 
