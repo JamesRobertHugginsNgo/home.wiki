@@ -91,7 +91,7 @@ test-group
 </a>
 </th>
 <td>
-Function for testing JavaScript code.
+Functions for testing JavaScript code.
 </td>
 </tr>
 
